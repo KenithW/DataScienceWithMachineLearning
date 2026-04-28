@@ -1,0 +1,101 @@
+suspect_id,alibi_statement,is_verified,reporting_officer
+309,In police custody for unrelated offence,TRUE,P.C. Dawson
+217," said he was gaming, but offline mode.",FALSE,P.C. Jennings
+230,Working late (Signed in by security),TRUE,P.C. White
+186,In police custody for unrelated offence,TRUE,P.C. Wilson
+137,In hospital for surgery (Records checked),TRUE,P.C. Newman
+4,Working late (Signed in by security),TRUE,P.C. Davies
+37,Claimed to be reading in bed.,FALSE,P.C. Norman
+259,In hospital for surgery (Records checked),TRUE,P.C. Hopkins
+99,At the gym (CCTV confirmed),TRUE,P.C. Oliver
+498,Claimed to be sleeping alone. No witnesses.,FALSE,P.C. Holland
+64,At home with partner (Partner confirmed),TRUE,P.C. Lloyd
+115,In police custody for unrelated offence,TRUE,P.C. Lowe
+175,At home with partner (Partner confirmed),TRUE,P.C. Payne
+151,Traffic camera confirmed location on M25,TRUE,P.C. Ryan
+149,At home with partner (Partner confirmed),TRUE,P.C. Brooks
+72,At home with partner (Partner confirmed),TRUE,P.C. Kaur
+275,Working late (Signed in by security),TRUE,P.C. Quinn
+303,Security logs confirm signed out at 20:15 (Before crime).,TRUE,D.S. Wright
+177," said he was gaming, but offline mode.",FALSE,P.C. Barker
+120,Traffic camera confirmed location on M25,TRUE,P.C. Bailey
+48,At the gym (CCTV confirmed),TRUE,P.C. Nelson
+302,Traffic camera confirmed location on M25,TRUE,P.C. Harrison
+375,In hospital for surgery (Records checked),TRUE,P.C. Cook
+381,At the gym (CCTV confirmed),TRUE,P.C. Bryan
+283,At home with partner (Partner confirmed),TRUE,P.C. Andrews
+328,Claimed to be home alone. CCTV at Vane HQ contradicts this.,FALSE,D.I. Holt
+14," said he was gaming, but offline mode.",FALSE,P.C. Green
+53,In police custody for unrelated offence,TRUE,P.C. Glover
+195,In police custody for unrelated offence,TRUE,P.C. Baker
+24,Stated he was watching TV. No digital footprint.,FALSE,P.C. Butler
+348,On flight to New York (Manifest checked),TRUE,P.C. Gough
+111,At the gym (CCTV confirmed),TRUE,P.C. Elliott
+215,Security logs confirm signed out at 20:15 (Before crime).,TRUE,D.S. Wilkinson
+45,At the gym (CCTV confirmed),TRUE,P.C. Simpson
+58,At home with partner (Partner confirmed),TRUE,P.C. Owens
+17,At home with partner (Partner confirmed),TRUE,P.C. Fisher
+362,At a wedding (Photos verified),TRUE,P.C. Norton
+50,At home with partner (Partner confirmed),TRUE,P.C. Hurst
+108,Traffic camera confirmed location on M25,TRUE,P.C. Taylor
+472,On flight to New York (Manifest checked),TRUE,P.C. Mellor
+233,In police custody for unrelated offence,TRUE,P.C. Campbell
+13,In police custody for unrelated offence,TRUE,P.C. Thomas
+112,Traffic camera confirmed location on M25,TRUE,P.C. Wilson
+351,Working late (Signed in by security),TRUE,P.C. Harris
+194,Traffic camera confirmed location on M25,TRUE,P.C. Francis
+368,Traffic camera confirmed location on M25,TRUE,P.C. Barnes
+80,In police custody for unrelated offence,TRUE,P.C. Spencer
+280,Claimed to be reading in bed.,FALSE,P.C. White
+288,Traffic camera confirmed location on M25,TRUE,P.C. Woods
+492,Working late (Signed in by security),TRUE,P.C. Hargreaves
+449,Admitted being at HQ for Board Meeting. Witnesses confirm.,TRUE,D.S. Middleton
+447,On flight to New York (Manifest checked),TRUE,P.C. Kelly
+296,At the gym (CCTV confirmed),TRUE,P.C. Phillips
+84,Traffic camera confirmed location on M25,TRUE,P.C. Cross
+397,Claimed to be sleeping alone. No witnesses.,FALSE,P.C. Miah
+317,On flight to New York (Manifest checked),TRUE,P.C. John
+482,At the gym (CCTV confirmed),TRUE,P.C. Thompson
+141,In police custody for unrelated offence,TRUE,P.C. Briggs
+173,In hospital for surgery (Records checked),TRUE,P.C. Humphries
+41," said he was gaming, but offline mode.",FALSE,P.C. Lamb
+117,Working late (Signed in by security),TRUE,P.C. Scott
+23,Claimed to be reading in bed.,FALSE,P.C. Hart
+16,In hospital for surgery (Records checked),TRUE,P.C. Randall
+322,On flight to New York (Manifest checked),TRUE,P.C. Richardson
+136,At a wedding (Photos verified),TRUE,P.C. Watts
+333,Claimed to be sleeping alone. No witnesses.,FALSE,P.C. Russell
+102,On flight to New York (Manifest checked),TRUE,P.C. Wilson
+345,At a wedding (Photos verified),TRUE,P.C. Higgins
+416,Traffic camera confirmed location on M25,TRUE,P.C. Saunders
+182,"Janitorial staff confirmed presence in lobby, not server room.",TRUE,D.S. Phillips
+190,At a wedding (Photos verified),TRUE,P.C. Kelly
+415," said he was gaming, but offline mode.",FALSE,P.C. Hewitt
+392,On flight to New York (Manifest checked),TRUE,P.C. Hawkins
+126,Traffic camera confirmed location on M25,TRUE,P.C. McLean
+326,Refused to account for whereabouts (Privacy reasons).,FALSE,P.C. Lynch
+340,In hospital for surgery (Records checked),TRUE,P.C. Byrne
+379,Said he was walking the dog in the park. No CCTV.,FALSE,P.C. Austin
+187,In police custody for unrelated offence,TRUE,P.C. Hale
+426,In hospital for surgery (Records checked),TRUE,P.C. Pritchard
+184,In hospital for surgery (Records checked),TRUE,P.C. Smith
+456,At the gym (CCTV confirmed),TRUE,P.C. Moore
+435,Refused to account for whereabouts (Privacy reasons).,FALSE,P.C. Smith
+310,Working late (Signed in by security),TRUE,P.C. Jackson
+334,Claimed to be sleeping alone. No witnesses.,FALSE,P.C. Bartlett
+466,Stated he was watching TV. No digital footprint.,FALSE,P.C. Matthews
+390,At home with partner (Partner confirmed),TRUE,P.C. Lloyd
+236," said he was gaming, but offline mode.",FALSE,P.C. Turner
+480,In hospital for surgery (Records checked),TRUE,P.C. Bond
+488,At a wedding (Photos verified),TRUE,P.C. Green
+82,Admitted being at HQ for Board Meeting. Witnesses confirm.,TRUE,D.S. Parker
+113,Working late (Signed in by security),TRUE,P.C. Griffiths
+36,Refused to account for whereabouts (Privacy reasons).,FALSE,P.C. Johnson
+485,Stated he was watching TV. No digital footprint.,FALSE,P.C. James
+414,Said he was walking the dog in the park. No CCTV.,FALSE,P.C. Oliver
+143,Working late (Signed in by security),TRUE,P.C. Collins
+458,Traffic camera confirmed location on M25,TRUE,P.C. Palmer
+359,Claimed to be reading in bed.,FALSE,P.C. Turner
+361,Refused to account for whereabouts (Privacy reasons).,FALSE,P.C. Hill
+52,Refused to account for whereabouts (Privacy reasons).,FALSE,P.C. Coates
+446,At the gym (CCTV confirmed),TRUE,P.C. Taylor
