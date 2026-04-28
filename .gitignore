@@ -1,0 +1,21 @@
+# Large data files
+data/emails.csv
+data/locations.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment
+.venv/
+env/
+venv/
